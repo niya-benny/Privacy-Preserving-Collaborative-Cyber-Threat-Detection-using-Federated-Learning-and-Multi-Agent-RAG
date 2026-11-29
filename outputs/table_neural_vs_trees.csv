@@ -1,0 +1,4 @@
+,Accuracy,Macro-F1,FAR,AMR,recall DoS,recall DDoS,recall PortScan,recall BruteForce,recall Botnet,recall WebAttack,recall Infiltration
+Federated trees + SecAgg (ours),0.9913,0.8988,0.0074,0.0095,0.9874,0.9993,0.9412,0.9732,0.8641,0.9044,0.5714
+FedAvg MLP (balanced loss) + SecAgg,0.9867,0.756,0.015,0.0111,0.9878,0.9983,0.9361,0.9727,0.4181,0.9254,0.0
+Centralised trees,0.9913,0.8988,0.0074,0.0095,0.9874,0.9993,0.9412,0.9732,0.8641,0.9044,0.5714
