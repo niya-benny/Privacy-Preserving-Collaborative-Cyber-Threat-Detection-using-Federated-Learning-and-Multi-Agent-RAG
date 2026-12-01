@@ -4,12 +4,19 @@ import pandas as pd
 
 
 def representative_values(xb_row, edges):
-    """One raw value per feature that falls into the given histogram bin, so that bin_data(values) == xb_row.
-    (The test set only stores binned data, so these are approximate values at each bin's lower boundary.)"""
+    """One raw value per feature that falls INSIDE the given histogram bin (the middle of the bin; outer bins get a value
+    5% beyond the outermost edge), so that bin_data(values) == xb_row even after the app rounds to 4 decimals.
+    (The test set only stores binned data, so these are approximate values, not the original ones.)"""
     vals = []
     for b, e in zip(xb_row, edges):
-        e = np.asarray(e, dtype=float)
-        vals.append(float(e[int(b) - 1]) if b > 0 else float(e[0]) - 1.0)
+        e, b = np.asarray(e, dtype=float), int(b)
+        if b == 0:
+            v = e[0] - max(abs(e[0]) * 0.05, 1.0)
+        elif b >= len(e):
+            v = e[-1] + max(abs(e[-1]) * 0.05, 1.0)
+        else:
+            v = (e[b - 1] + e[b]) / 2.0
+        vals.append(float(v))
     return np.array(vals)
 
 

@@ -110,6 +110,9 @@ with tab4:
             pool = np.arange(len(te["y"])) if want == "Any" else np.where(te["y"] == classes.index(want))[0]
             st.session_state["flow_idx"] = int(np.random.default_rng().choice(pool))
         i = st.session_state["flow_idx"]
+        pick = st.number_input("Specific test-flow number (-1 = use the drawn flow)", min_value=-1, max_value=len(te["y"]) - 1, value=-1, step=1)
+        if pick >= 0:
+            i = int(pick)
         true = classes[int(te["y"][i])]
         vals = representative_values(te["Xb"][i], edges)
 

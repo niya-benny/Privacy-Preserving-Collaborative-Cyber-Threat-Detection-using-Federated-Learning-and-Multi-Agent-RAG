@@ -1,0 +1,17 @@
+Idle Mean,Bwd Packet Length Std,Fwd Packet Length Max,Total Length of Fwd Packets,Packet Length Std,Idle Std,Down/Up Ratio,Bwd Packet Length Min,Average Packet Size,Active Mean,Fwd PSH Flags,Active Std,Total Fwd Packets,Bwd Header Length,Fwd Packet Length Mean,Bwd Packets/s,Init_Win_bytes_backward,FIN Flag Count,Fwd Header Length,Idle Max,Label
+1,1,2,3,2,1,1,1,1,1,1,1,3,3,1,11,10,1,6,1,BENIGN
+1,1,1,1,1,1,1,1,1,1,1,1,3,4,1,11,9,1,9,1,BENIGN
+1,1,1,1,1,1,1,1,1,1,1,1,3,1,1,1,1,1,9,1,DoS
+10,8,18,20,16,1,2,1,25,3,1,1,6,11,18,5,6,1,15,10,DoS
+1,1,2,4,1,1,1,1,4,1,1,1,4,1,2,1,1,1,7,1,DDoS
+1,11,3,5,21,1,3,1,28,1,1,1,3,9,4,15,5,1,6,1,DDoS
+1,1,2,2,1,1,1,2,1,1,1,1,2,2,1,24,10,1,3,1,PortScan
+1,1,1,1,1,1,1,1,1,1,1,1,5,1,1,1,1,1,11,1,PortScan
+1,2,3,14,3,1,2,1,6,1,1,1,9,13,4,14,4,1,20,1,BruteForce
+1,3,22,26,10,1,2,1,11,1,1,1,11,14,21,14,7,1,22,1,BruteForce
+1,3,11,15,9,1,1,1,7,1,1,1,4,5,15,22,6,1,7,1,Botnet
+1,1,1,1,1,1,2,3,1,1,1,1,3,4,1,15,2,1,7,1,Botnet
+1,1,1,1,1,1,1,1,1,1,1,1,3,4,1,11,10,1,9,1,WebAttack
+1,1,1,1,1,1,1,1,1,1,1,1,3,4,1,11,10,1,9,1,WebAttack
+1,1,1,1,1,1,2,3,1,1,1,1,10,12,1,15,2,1,21,1,Infiltration
+1,1,23,27,11,1,1,3,16,1,1,1,11,14,24,20,9,1,22,1,Infiltration
